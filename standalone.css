@@ -136,3 +136,5 @@
 @media (max-width: 42rem) {
   .prototype-story { grid-template-columns: 1fr; }
 }
+
+.brand-film { display: block; width: 100%; height: auto; border-radius: .65rem; }
