@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniOn | Julia Joung</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="mannam.css">
+  <link rel="stylesheet" href="standalone.css">
+  <script src="mannam.js" defer></script>
+  <script src="prototype-playback.js" defer></script>
+</head>
+<body>
+  <main class="case-study case-with-outline">
+    <div class="case-layout">
+      <div class="case-sidebar">
+        <a class="case-home" href="#top">Julia Joung</a>
+        <nav class="case-outline" aria-label="Case study outline">
+          <a href="#problem">Problem and Value</a>
+          <a href="#key-features">Key Features</a>
+          <a href="#competitors">Competitive Review</a>
+          <a href="#personas">Personas</a>
+          <a href="#user-journey">User Journey</a>
+          <a href="#design-process">Design Process</a>
+          <a href="#brand">Brand Strategy</a>
+          <a href="#prototype">Final Prototype</a>
+        </nav>
+      </div>
+      <article id="top">
+        <div class="case-hero">
+          <h1>UniOn</h1>
+          <p>A verified campus community concept that brings course and professor information, events, student discussions, and peer resources into one place.</p>
+          <p class="role">Daeun (Julia) Joung<br>CD Studio: Digital Product · Fall 2026</p>
+        </div>
+
+        <section id="problem" tabindex="-1" aria-labelledby="problem-title">
+          <h2 id="problem-title">Problem and Value</h2>
+          <h3>The problem</h3>
+          <p>How might we make it easier for college students to connect with peers at their own school and stay informed about campus life?</p>
+          <h3>The value</h3>
+          <p>A private, verified student community would give students one place to ask peers for advice, learn about classes, and discover activities at their school.</p>
+        </section>
+
+        <section id="key-features" tabindex="-1" aria-labelledby="features-title">
+          <h2 id="features-title">Key Features</h2>
+          <div class="case-grid case-process">
+            <div>
+              <img class="feature-icon" src="assets/feature-events.webp" alt=""><h3 class="feature-title-stacked">Campus events<br>and activities</h3>
+              <p>Students and clubs could post and discover events, meetings, and workshops at their school.</p>
+            </div>
+            <div>
+              <img class="feature-icon" src="assets/feature-course.webp" alt=""><h3>Course and professor discussions</h3>
+              <p>Students could share what classes are like, recommend courses, and learn from peers’ experiences.</p>
+            </div>
+            <div>
+              <img class="feature-icon" src="assets/feature-board.webp" alt=""><h3>Student community board</h3>
+              <p>Students could ask questions, get help, and buy, sell, or borrow items within their campus community.</p>
+            </div>
+            <div>
+              <img class="feature-icon" src="assets/feature-verified.webp" alt=""><h3>Verified student community</h3>
+              <p>The concept uses a school email address and school code to verify access to a private, school-specific community.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="competitors" tabindex="-1" aria-labelledby="competitors-title">
+          <h2 id="competitors-title">Competitive Review</h2>
+          <div class="competitors-grid">
+            <div><img src="assets/fizz.webp" alt=""><h3>Fizz</h3><p>Private college communities support social conversation, with less emphasis on structured course information.</p></div>
+            <div><img src="assets/rmp.webp" alt=""><h3>Rate My Professors</h3><p>Ratings and reviews help students learn about professors, with limited course coverage and few broader campus features.</p></div>
+            <div><img src="assets/reddit.webp" alt=""><h3>Reddit</h3><p>Broad topic coverage can make campus information harder to find, and student status is generally unverified.</p></div>
+          </div>
+<div class="comparison-scroll" role="region" aria-label="Feature comparison" tabindex="0"><table class="comparison" aria-label="Feature comparison"><thead><tr>
+<th scope="col">Feature</th>
+<th scope="col">UniOn</th>
+<th scope="col">Fizz</th>
+<th scope="col"><abbr title="Rate My Professors">RMP</abbr></th>
+<th scope="col">Reddit</th>
+</tr></thead><tbody>
+<tr><th scope="row">School-specific community</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+</tr>
+<tr><th scope="row">Student verification</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+</tr>
+<tr><th scope="row">Course discussions / recommendations</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+</tr>
+<tr><th scope="row">Professor information</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+</tr>
+<tr><th scope="row">Campus events</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+</tr>
+<tr><th scope="row">Community Q&A</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+</tr>
+<tr><th scope="row">Student connections</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+</tr>
+<tr><th scope="row">Structured campus hub</th>
+<td><span aria-hidden="true">✓</span><span class="sr-only">Strong feature</span></td>
+<td><span aria-hidden="true">△</span><span class="sr-only">Limited or indirect</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+<td><span aria-hidden="true">×</span><span class="sr-only">Not a core feature</span></td>
+</tr>
+</tbody></table></div><ul class="comparison-key" aria-label="Comparison key">
+<li>✓ Strong feature</li>
+<li>△ Limited or indirect</li>
+<li>× Not a core feature</li>
+</ul>        </section>
+
+        <section id="personas" tabindex="-1" aria-labelledby="personas-title">
+          <h2 id="personas-title">Personas</h2>
+<div class="persona-profiles persona-intros">
+<div class="persona-profile"><div class="persona-heading"><img class="persona-avatar" src="assets/kevin.webp" alt="" width="64" height="64"><div><h3 id="persona-kevin">Kevin</h3>
+              <p class="persona-meta">20 · Junior · Fashion Design</p></div></div>
+              <p>Kevin has been at his university for two years. He knows campus life and now wants advice specific to his major and career.</p>
+              <blockquote>“The best information usually comes from other students—I just wish it was easier to find.”</blockquote></div>
+<div class="persona-profile"><div class="persona-heading"><img class="persona-avatar" src="assets/joanna.webp" alt="" width="64" height="64"><div><h3 id="persona-joanna">Joanna</h3>
+              <p class="persona-meta">18 · First-year student · Undeclared</p></div></div>
+              <p>Joanna has just started college and is living away from home for the first time. She’s unfamiliar with campus and wants to meet people and get involved.</p>
+              <blockquote>“There’s so much happening on campus, but I don’t know where to start.”</blockquote></div>
+</div>
+<div class="persona-category"><h3><span class="section-icon" aria-hidden="true">◎</span>Goals</h3><div class="persona-profiles"><div class="persona-detail" role="group" aria-label="Kevin"><ul>
+                <li>Find major-specific resources and recommendations from students with similar experience.</li>
+                <li>Find quality, affordable fabrics and materials.</li>
+                <li>Discover internships and freelance opportunities.</li>
+                <li>Connect with upperclassmen, alumni, and other students.</li>
+              </ul></div><div class="persona-detail" role="group" aria-label="Joanna"><ul>
+                <li>Make friends and meet other students.</li>
+                <li>Discover clubs and campus events.</li>
+                <li>Learn about classes and professors.</li>
+                <li>Connect with potential roommates and classmates.</li>
+                <li>Feel more comfortable and involved on campus.</li>
+              </ul></div></div></div>
+<div class="persona-category"><h3><span class="section-icon" aria-hidden="true">!</span>Pain points</h3><div class="persona-profiles"><div class="persona-detail" role="group" aria-label="Kevin"><ul>
+                <li>Major-specific information is scattered, and useful recommendations get buried in group chats.</li>
+                <li>Internships are spread across platforms.</li>
+                <li>General campus communities contain information irrelevant to his major.</li>
+                <li>It’s hard to reach upperclassmen and alumni with relevant experience.</li>
+              </ul></div><div class="persona-detail" role="group" aria-label="Joanna"><ul>
+                <li>She doesn’t know who to ask for help.</li>
+                <li>Campus information is scattered across platforms.</li>
+                <li>She struggles to find clubs and events that interest her.</li>
+                <li>She knows little about classes and professors.</li>
+                <li>Navigating dorms, roommates, and campus life feels overwhelming.</li>
+              </ul></div></div></div>
+<div class="persona-category"><h3><span class="section-icon" aria-hidden="true">↻</span>Behaviors</h3><div class="persona-profiles"><div class="persona-detail" role="group" aria-label="Kevin"><ul>
+                <li>Asks classmates where they buy fabrics and materials.</li>
+                <li>Checks Instagram and LinkedIn for internships.</li>
+                <li>Uses Rate My Professors before choosing classes.</li>
+                <li>Shares resources in group chats and relies on word of mouth in his major.</li>
+              </ul></div><div class="persona-detail" role="group" aria-label="Joanna"><ul>
+                <li>Follows school and club accounts on Instagram and checks school emails for announcements.</li>
+                <li>Searches Reddit for campus questions.</li>
+                <li>Joins GroupMe chats for classes and dorms.</li>
+                <li>Asks classmates questions when she feels comfortable.</li>
+                <li>Looks across several platforms for campus information.</li>
+              </ul></div></div></div>
+<div class="persona-category"><h3><span class="section-icon" aria-hidden="true">✦</span>Needs</h3><div class="persona-profiles"><div class="persona-detail" role="group" aria-label="Kevin"><p>A network for his major where he can exchange resources, find opportunities, and get trusted advice from students who understand his field.</p></div><div class="persona-detail" role="group" aria-label="Joanna"><p>A welcoming, trustworthy place to learn how campus works, find her community, and connect with verified students.</p></div></div></div>
+        </section>
+
+        <section id="user-journey" tabindex="-1" aria-labelledby="journey-title">
+          <h2 id="journey-title">User Journey</h2>
+<ol class="journey"><li>Look for advice on choosing classes.</li><li>Ask other first-year students.</li><li>Check the course catalog. The descriptions are too general.</li><li>Search Reddit. Find little relevant information.</li><li>Check Rate My Professors. The professor isn’t listed.</li><li>Ask around again or register without knowing what to expect.</li></ol><h3>Empathy Map</h3><dl class="empathy"><div><dt>Says</dt><dd><ul><li>Is anyone selling a cutting mat?</li><li>What do people actually do and learn in this class?</li><li>I don’t know who to ask.</li><li>How do people find out about campus events?</li></ul></dd></div><div><dt>Thinks</dt><dd><ul><li>I wish I could ask an upperclassman.</li><li>There has to be an easier way to find information.</li><li>Am I missing out on something?</li><li>I wish all the information was in one place.</li><li>Where is everybody finding class information?</li></ul></dd></div><div><dt>Does</dt><dd><ul><li>Asks a friend.</li><li>Contacts an advisor.</li><li>Searches Reddit for classes and professors.</li><li>Checks Rate My Professors.</li><li>Follows the school’s Instagram account.</li></ul></dd></div><div><dt>Feels</dt><dd><ul><li>Frustrated and unresolved</li><li>Curious and excited</li><li>Confused and uncertain</li><li>Overwhelmed, left out, and nervous</li></ul></dd></div></dl>
+        </section>
+
+        <section id="design-process" tabindex="-1" aria-labelledby="process-title">
+          <h2 id="process-title">Design Process</h2>
+
+          <h3>Information architecture</h3>
+          <p>After entering a school-specific community, students would land on a personalized home feed for major updates, events, discussions, and courses. Courses, Community, and Events give students dedicated places to look for information. Marketplace, Housing, and Career cover peer exchanges and opportunities. My UniOn collects schedules, posts, saved items, and comments.</p>
+          <h3>User flow</h3>
+          <p>The flow maps account entry and the routes into each part of the campus community.</p>
+<figure class="source"><a href="assets/12.webp" target="_blank" rel="noopener" aria-label="Open full-size Original UniOn user flow"><img src="assets/12.webp" alt="Original UniOn user flow"></a><figcaption>Original UniOn user flow · Select to enlarge</figcaption></figure>
+          <h3>Wireframes</h3>
+          <p>Five early grayscale layouts explore how to organize the proposed tools and feeds.</p>
+<figure class="source"><a href="assets/13.webp" target="_blank" rel="noopener" aria-label="Open full-size Original low-fidelity wireframes"><img src="assets/13.webp" alt="Original low-fidelity wireframes"></a><figcaption>Original low-fidelity wireframes · Select to enlarge</figcaption></figure>
+        </section>
+        <section id="brand" tabindex="-1" aria-labelledby="brand-title">
+          <h2 id="brand-title">Brand Strategy</h2>
+          <p>The positioning map places UniOn on the campus-specific side, with an emphasis on practical and academic needs alongside student connection.</p>
+<h3>Brand positioning map</h3><div class="comparison-scroll" role="region" aria-label="Brand positioning map" tabindex="0"><div class="positioning"><p>Practical / Academic</p><div class="positioning-body"><span>General</span><ul aria-label="Relative brand positions"><li style="--x:44%;--y:6%">Rate My Professor</li><li style="--x:60%;--y:6%">Handshake</li><li style="--x:95%;--y:6%">UniOn</li><li style="--x:92%;--y:14%">Everytime</li><li style="--x:94%;--y:42%">CampusGroups</li><li style="--x:12%;--y:67%">Reddit</li><li style="--x:14%;--y:77%">Discord</li><li style="--x:4%;--y:93%">Bumble</li><li style="--x:54%;--y:61%">GroupMe</li><li style="--x:92%;--y:73%">Fizz</li><li style="--x:85%;--y:82%">Patio</li></ul><span>Campus specific</span></div><p>Social / Community</p></div></div><div class="comparison-scroll" role="region" aria-label="Brand comparison" tabindex="0"><table class="comparison brand-table"><caption>Brand comparison</caption><thead><tr><th scope="col">Brand</th><th scope="col">Color</th><th scope="col">Typography</th><th scope="col">Vision</th></tr></thead><tbody><tr><th scope="row"><img src="assets/brand-0.webp" alt="">Everytime</th><td>Red, white</td><td>Clean Korean sans-serif</td><td>Collaborative campus life</td></tr>
+<tr><th scope="row"><img src="assets/brand-1.webp" alt="">Fizz</th><td>Bright, energetic</td><td>Bold, rounded sans-serif</td><td>Social campus belonging</td></tr>
+<tr><th scope="row"><img src="assets/brand-2.webp" alt="">GroupMe</th><td>Blue, white</td><td>Simple sans-serif</td><td>Connected groups</td></tr>
+<tr><th scope="row"><img src="assets/brand-3.webp" alt="">Patio</th><td>Bright, youthful</td><td>Rounded sans-serif</td><td>Student friendship</td></tr>
+<tr><th scope="row"><img src="assets/brand-4.webp" alt="">Reddit</th><td>Orange-red, white</td><td>Reddit Sans</td><td>Community for everyone</td></tr>
+<tr><th scope="row"><img src="assets/brand-5.webp" alt="">Discord</th><td>Blue-purple, black, white</td><td>Expressive sans-serif</td><td>Belonging</td></tr>
+<tr><th scope="row"><img src="assets/brand-6.webp" alt="">Bumble</th><td>Yellow, black</td><td>—</td><td>Healthy relationships</td></tr>
+<tr><th scope="row"><img src="assets/brand-7.webp" alt="">Handshake</th><td>Lime green, black</td><td>Modern sans-serif</td><td>Career accessibility</td></tr>
+<tr><th scope="row"><img src="assets/brand-8.webp" alt="">Rate My Professor</th><td>Blue-oriented</td><td>Functional sans-serif</td><td>Informed academic choices</td></tr>
+<tr><th scope="row"><img src="assets/brand-9.webp" alt="">Campus Groups</th><td>Blue-oriented</td><td>Professional sans-serif</td><td>Engaged campuses</td></tr></tbody></table></div>
+          <h3 class="brand-heading"><span class="section-icon" aria-hidden="true">◎</span>Vision</h3>
+          <p>Create a campus experience where every student feels connected, supported, and able to make the most of college.</p>
+          <h3 class="brand-heading"><span class="section-icon" aria-hidden="true">⚑</span>Mission</h3>
+          <p>Bring students together in a verified, school-specific community to share knowledge, exchange trusted advice, discover opportunities, and build connections.</p>
+          <h3 class="brand-heading"><span class="section-icon" aria-hidden="true">✦</span>Personality</h3>
+          <p>Friendly, trustworthy, conversational, and inclusive.</p>
+        </section>
+        <section id="prototype" aria-labelledby="prototype-title">
+          <h2 id="prototype-title">Final Prototype</h2>
+          <div class="prototype-story">
+            <div class="prototype-copy">
+              <h3>Onboarding</h3>
+              <p class="prototype-headline">Your campus. Your experience.</p>
+              <p>Personalize your experience based on your major, academic year, and courses to access information relevant to you.</p>
+            </div>
+            <div class="prototype-clips">
+              <video controls muted loop playsinline preload="auto" aria-label="Onboarding clip 1" src="assets/video/onboarding-1.mp4"></video>
+              <video controls muted loop playsinline preload="auto" aria-label="Onboarding walkthrough" src="assets/video/onboarding-walkthrough.mp4"></video>
+            </div>
+          </div>
+          <div class="prototype-story">
+            <div class="prototype-copy">
+              <h3>Community</h3>
+              <p class="prototype-headline">Ask anything.</p>
+              <p>Connect with the entire campus or narrow your community by major or academic year. Ask questions, share experiences, and exchange advice anonymously with verified peers.</p>
+            </div>
+            <div class="prototype-clips">
+              <video controls muted loop playsinline preload="auto" aria-label="Community clip 1" src="assets/video/community-1.mp4"></video>
+              <video controls muted loop playsinline preload="auto" aria-label="Community clip 2" src="assets/video/community-2.mp4"></video>
+            </div>
+          </div>
+          <div class="prototype-story">
+            <div class="prototype-copy">
+              <h3>Class &amp; Professor</h3>
+              <p class="prototype-headline">Know before you enroll.</p>
+              <p>Explore Parsons courses and professors, discover honest student reviews, and ask course-specific questions to make more informed academic decisions.</p>
+            </div>
+            <div class="prototype-clips">
+              <video controls muted loop playsinline preload="auto" aria-label="Class &amp; Professor clip 1" src="assets/video/courses-1.mp4"></video>
+              <video controls muted loop playsinline preload="auto" aria-label="Class &amp; Professor clip 2" src="assets/video/courses-2.mp4"></video>
+            </div>
+          </div>
+          <div class="prototype-story">
+            <div class="prototype-copy">
+              <h3>Events &amp; Clubs</h3>
+              <p class="prototype-headline">More than just a classroom.</p>
+              <p>Discover campus events and explore student clubs in one place. Find opportunities to connect with others and become more involved in campus life.</p>
+            </div>
+            <div class="prototype-clips">
+              <video controls muted loop playsinline preload="auto" aria-label="Events &amp; Clubs clip 1" src="assets/video/campus-life-1.mp4"></video>
+              <video controls muted loop playsinline preload="auto" aria-label="Events &amp; Clubs clip 2" src="assets/video/campus-life-2.mp4"></video>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
